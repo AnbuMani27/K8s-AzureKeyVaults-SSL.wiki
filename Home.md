@@ -1,5 +1,7 @@
 Welcome to the Kube-Helm-CustomDomain-KeyVaultSSL wiki!
 
+![alt text](https://github.com/AnbuMani27/Kube-Helm-CustomDomain-KeyVaultSSL/blob/main/Images/Image.PNG)
+
 [1.Pre-Requisites](https://github.com/AnbuMani27/Kube-Helm-CustomDomain-KeyVaultSSL/wiki/1.-Pre-Requisites) <br>
 [2.Create Azure AKS Service](https://github.com/AnbuMani27/Kube-Helm-CustomDomain-KeyVaultSSL/wiki/2.-Create-Azure-Kubernetes-Service(AKS)) <br>
 [3.Create New Project and Dockerize the Project](https://github.com/AnbuMani27/Kube-Helm-CustomDomain-KeyVaultSSL/wiki/3.-Create-New-Project-and-Dockerize-the-Project) <br>
